@@ -1,126 +1,128 @@
 ---
-title: "Event 1"
-date: 2024-01-01
+title: "FCAJ Community Day"
+date: 2026-05-23
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+## FCAJ Community Day Report
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+**Date:** May 23, 2026  
+**Role:** Attendee
 
-### Event Objectives
+### Event objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Provide career direction and development strategies for IT engineers in the AI era.
+- Share best practices for Prompt Engineering and effective AI Context.
+- Explain enterprise Multi-Agent architecture for solving complex problems securely.
+- Present new Amazon CloudFront pricing options and advanced security capabilities.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Nguyễn Gia Hưng** – Solution Architect, AWS Vietnam; founder of SC.
+- **Tình Trương** – Platform Engineer, Gotam X.
+- **Hải Anh** – Pacific Vietnam.
+- **Nguyễn Tuấn Thịnh** – DevOps Engineer.
+- **Uyển and Thảo** – Hackathon team, UTM Morpo project.
+- **Vy Lam** – AI system implementation specialist for VBBank.
 
-### Key Highlights
+## Key highlights
 
-#### Identifying the drawbacks of legacy application architecture
+### Career direction in the AI era
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+The Jevons paradox suggests that when AI lowers the cost of producing software, demand for software may increase and create new work.
 
-#### Transitioning to modern application architecture – Microservices
+Tasks such as fixing AI-generated defects, maintaining systems, AI DevOps, and Platform Engineering will become increasingly important. Engineers need a strong technical foundation, business knowledge, and practical products rather than demonstrations alone.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+### Optimizing Context for AI
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+Too many unrelated plugins, rules, and data sources can distract an AI model and reduce response quality. Context should be narrow but deep, with a clear **Goal**, **Role**, and **Format** based on the actual business domain.
 
-#### Domain-Driven Design (DDD)
+An AI mindset and the ability to apply AI appropriately are important skills in the modern labor market.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+### Reducing LLM variability
 
-#### Event-Driven Architecture
+An LLM is a probabilistic engine, so results may vary between runs even when temperature is zero. Differences can come from floating-point calculations on GPUs and inference optimization techniques.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+Recommended approaches include:
 
-#### Compute Evolution
+- Run a task multiple times to identify a common result.
+- Self-host a model where appropriate.
+- Use JSON Mode.
+- Test continuously.
+- Design downstream systems to validate malformed or unstable output.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+### Amazon CloudFront cost and security optimization
 
-#### Amazon Q Developer
+Flat Rate Pricing provides Free, Pro, Business, and Premium plans with AWS WAF integration, helping reduce the risk of bill spikes caused by DDoS attacks or abnormal traffic.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+VPC Origin hides an origin server from the public internet and permits private connections from CloudFront. CloudFront also supports mTLS, geographic restrictions, and DDoS protection at the edge.
 
-### Key Takeaways
+### Lessons from a 36-hour Hackathon
 
-#### Design Mindset
+Morpo is an AI interface editor that converts photographs or hand-drawn designs into HTML and CSS. Users can edit the generated interface directly instead of asking AI to regenerate everything, reducing token usage.
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+Important lessons included focusing on one real problem, avoiding feature creep, assigning work clearly, and maintaining personal health during the competition.
 
-#### Technical Architecture
+### Building an enterprise Multi-Agent system
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+The case study addressed credit assessment for startups that lack collateral and rely mainly on intellectual property.
 
-#### Modernization Strategy
+Multi-Agent architecture is appropriate when Context is too large and multiple specialist roles are required, such as finance, market research, and risk management. Separating roles prevents the Context Window from growing unnecessarily and reduces knowledge drift.
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+Enterprise systems require:
 
-### Applying to Work
+- Input and output guardrails.
+- Prompt Injection protection.
+- Output filtering.
+- API key rotation.
+- Audit trails.
+- Selective knowledge transfer based on information used by real specialists.
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+## What I learned
 
-### Event Experience
+### Design mindset
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+- **Business-first:** Use Working Backwards to identify who uses the system, what they use, and why.
+- A system must be secure and reliable and provide an Audit Trail for accountability.
+- AI adoption decisions must connect to user needs and measurable business value.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+### Technical architecture
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- MCP attack vectors require isolated Agent permissions.
+- Infrastructure as Code and Terraform can automate infrastructure management.
+- Multi-Agent Orchestration should follow divide-and-conquer, with a clear Role and Goal for each Agent.
+- Downstream systems must validate unstable LLM output.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+### Modernization strategy
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Engineers should not depend on AI while neglecting core backend skills such as password hashing and JWT authentication.
+- An enterprise AI Engineer must first be a Software Engineer who can integrate AI securely.
+- ROI should be calculated using real data before implementation.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+## Applying the lessons to work
 
-#### Some event photos
-*Add your event photos here*  
+- Standardize prompts, remove unnecessary rules, and provide focused Context.
+- Use CloudFront to filter unwanted requests and VPC Origin to protect origin servers.
+- Divide Multi-Agent workflows into research, review, and synthesis Agents.
+- Practice Terraform to manage infrastructure instead of relying only on the AWS Console.
+- Add downstream validation for JSON and other AI-generated output.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+## Event experience
+
+The event provided practical career direction and a realistic view of AI capabilities and limitations in enterprise environments.
+
+Sessions ranged from IT career strategy to internal bank credit assessment. Security discussions emphasized that AI-generated code must always be reviewed and tested before entering production.
+
+The Hackathon experience also demonstrated that a product solving one real problem well is more valuable than a product containing many incomplete features.
+
+## Lessons learned
+
+- AI does not eliminate the role of software engineers, but it requires stronger system design, process management, and business knowledge.
+- Backend, security, and Infrastructure as Code skills are foundations for safe GenAI implementation.
+- Enterprise systems must be secure, reliable, and aligned with real user needs, not merely functional.
+
+## Conclusion
+
+The event helped me develop a more practical understanding of career development, Prompt Engineering, Multi-Agent systems, Amazon CloudFront, security, and enterprise AI implementation.

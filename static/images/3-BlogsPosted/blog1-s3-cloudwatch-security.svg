@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Luồng giám sát bảo mật Amazon S3 bằng CloudWatch</title>
+  <desc id="desc">S3 access logs được gửi đến CloudWatch Logs, sau đó được phân tích để tạo dashboard bảo mật.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#777"/></marker>
+    <style>
+      .box { stroke-width: 1.5; rx: 14; }
+      .line { fill: none; stroke: #777; stroke-width: 2; marker-end: url(#arrow); }
+      .title { font: 600 21px Arial, sans-serif; fill: #182033; text-anchor: middle; }
+      .subtitle { font: 17px Arial, sans-serif; fill: #5e5878; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="275" y="25" width="350" height="70" class="box" fill="#f5f0e9" stroke="#8f857c"/>
+  <text x="450" y="67" class="title">S3 access logs</text>
+  <path d="M450 95 L450 135" class="line"/>
+  <rect x="245" y="140" width="410" height="90" class="box" fill="#e2f6f0" stroke="#54a99b"/>
+  <text x="450" y="178" class="title">CloudWatch Logs</text>
+  <text x="450" y="207" class="subtitle">Vended Logs, tự động chuyển JSON</text>
+  <path d="M365 230 L190 280" class="line"/><path d="M450 230 L450 280" class="line"/><path d="M535 230 L710 280" class="line"/>
+  <rect x="35" y="285" width="260" height="90" class="box" fill="#efedff" stroke="#7770bd"/>
+  <text x="165" y="323" class="title">Logs Insights</text><text x="165" y="352" class="subtitle">Truy vấn SQL-like</text>
+  <rect x="320" y="285" width="260" height="90" class="box" fill="#efedff" stroke="#7770bd"/>
+  <text x="450" y="323" class="title">Metric filters &amp; alarms</text><text x="450" y="352" class="subtitle">Cảnh báo tự động</text>
+  <rect x="605" y="285" width="260" height="90" class="box" fill="#efedff" stroke="#7770bd"/>
+  <text x="735" y="323" class="title">Contributor Insights</text><text x="735" y="352" class="subtitle">Xếp hạng IP, requester</text>
+  <path d="M165 375 L365 430" class="line"/><path d="M450 375 L450 430" class="line"/><path d="M735 375 L535 430" class="line"/>
+  <rect x="235" y="435" width="430" height="95" class="box" fill="#fff0e9" stroke="#bd8874"/>
+  <text x="450" y="475" class="title">Dashboard bảo mật</text><text x="450" y="506" class="subtitle">Giám sát, cảnh báo &amp; tuân thủ tổng hợp</text>
+</svg>
+

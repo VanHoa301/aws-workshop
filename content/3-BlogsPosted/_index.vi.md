@@ -1,22 +1,22 @@
 ---
-title: "Các bài blogs đã đăng"
-date: 2024-01-01
+title: "Các bài blog đã đăng"
+date: 2026-07-13
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+Danh sách các bài viết chia sẻ kiến thức và kinh nghiệm về AWS, điện toán đám mây và bảo mật.
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 1 – Giám sát bảo mật Amazon S3 không cần xây pipeline](3.1-Blog1/)
 
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Bài viết trình bày cách Amazon CloudWatch tiếp nhận S3 Server Access Logs dưới dạng Vended Logs, tự động chuyển đổi log thành JSON và cung cấp Logs Insights, Metric Filters, Alarms cùng Contributor Insights để xây dựng dashboard bảo mật.
 
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 2 – Amazon EC2 Auto Scaling Group](3.2-Blog2/)
+
+Bài viết chia sẻ những kiến thức thực tế về khả năng tự động mở rộng, thu hẹp và tự phục hồi của EC2 Auto Scaling Group, vai trò của CloudWatch và Application Load Balancer, cùng những trường hợp nên hoặc không nên sử dụng ASG.
+
+### [Blog 3 – Xây dựng Upload File Service trên AWS với Presigned URL](3.3-Blog3/)
+
+Bài viết chia sẻ kiến trúc upload file trực tiếp lên Amazon S3 bằng Presigned URL, cách API Gateway, Lambda, IAM và EventBridge phối hợp để giảm tải Backend và xử lý file theo hướng sự kiện.

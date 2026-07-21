@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+  <title id="title">Kiến trúc ứng dụng sử dụng Amazon EC2 Auto Scaling Group</title>
+  <desc id="desc">Người dùng truy cập qua Route 53, WAF và CloudFront, xác thực bằng Cognito, sau đó lưu lượng đi qua Application Load Balancer tới các EC2 trong Auto Scaling Group.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <style>
+      .box { stroke-width: 2; rx: 12; }
+      .arrow { fill: none; stroke: #64748b; stroke-width: 2.2; marker-end: url(#arrow); }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 7 6; }
+      .t1 { font: 600 18px Arial, sans-serif; fill: #172033; text-anchor: middle; }
+      .t2 { font: 14px Arial, sans-serif; fill: #536078; text-anchor: middle; }
+      .label { font: 600 16px Arial, sans-serif; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect x="20" y="20" width="1060" height="640" rx="22" fill="#fbfdff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="48" y="54" class="label">AWS Cloud</text>
+
+  <rect x="55" y="275" width="125" height="76" class="box" fill="#f8fafc" stroke="#64748b"/>
+  <text x="118" y="307" class="t1">Người dùng</text>
+  <text x="118" y="332" class="t2">Web / Mobile</text>
+
+  <rect x="220" y="95" width="135" height="70" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="288" y="125" class="t1">AWS WAF</text>
+  <text x="288" y="149" class="t2">Lọc request</text>
+
+  <rect x="220" y="275" width="135" height="76" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="288" y="307" class="t1">Route 53</text>
+  <text x="288" y="332" class="t2">DNS</text>
+
+  <rect x="400" y="275" width="150" height="76" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="475" y="307" class="t1">CloudFront</text>
+  <text x="475" y="332" class="t2">CDN</text>
+
+  <rect x="400" y="95" width="150" height="70" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="475" y="125" class="t1">Cognito</text>
+  <text x="475" y="149" class="t2">Xác thực JWT</text>
+
+  <rect x="600" y="70" width="430" height="210" rx="18" fill="#fff8e8" stroke="#eab308" stroke-width="2"/>
+  <text x="622" y="98" class="label">Public subnet</text>
+
+  <rect x="640" y="130" width="190" height="82" class="box" fill="#fff3dd" stroke="#f59e0b"/>
+  <text x="735" y="163" class="t1">Application</text>
+  <text x="735" y="187" class="t1">Load Balancer</text>
+
+  <rect x="860" y="130" width="130" height="82" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="925" y="163" class="t1">NAT</text>
+  <text x="925" y="187" class="t1">Gateway</text>
+
+  <rect x="600" y="320" width="430" height="210" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="622" y="348" class="label">Private subnet</text>
+  <rect x="625" y="370" width="380" height="130" rx="14" fill="#fff" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="815" y="397" class="t2">EC2 Auto Scaling Group</text>
+
+  <rect x="650" y="415" width="95" height="60" class="box" fill="#fff3dd" stroke="#f59e0b"/>
+  <text x="698" y="442" class="t1">EC2 1</text><text x="698" y="462" class="t2">Instance</text>
+  <rect x="768" y="415" width="95" height="60" class="box" fill="#fff3dd" stroke="#f59e0b"/>
+  <text x="816" y="442" class="t1">EC2 2</text><text x="816" y="462" class="t2">Instance</text>
+  <rect x="886" y="415" width="95" height="60" class="box" fill="#fff3dd" stroke="#f59e0b"/>
+  <text x="934" y="442" class="t1">EC2 N</text><text x="934" y="462" class="t2">Instance</text>
+
+  <rect x="600" y="565" width="190" height="70" class="box" fill="#ecfccb" stroke="#65a30d"/>
+  <text x="695" y="595" class="t1">Amazon S3</text><text x="695" y="619" class="t2">Object storage</text>
+  <rect x="840" y="565" width="190" height="70" class="box" fill="#f4e8ff" stroke="#8b5cf6"/>
+  <text x="935" y="595" class="t1">DynamoDB</text><text x="935" y="619" class="t2">Metadata</text>
+
+  <path d="M180 313 L215 313" class="arrow"/>
+  <path d="M355 313 L395 313" class="arrow"/>
+  <path d="M550 313 L625 190" class="arrow"/>
+  <path d="M288 275 L288 170" class="arrow"/>
+  <path d="M355 130 L395 130" class="arrow"/>
+  <path d="M550 130 L635 160" class="arrow"/>
+  <path d="M735 212 L735 365" class="arrow"/>
+  <path d="M925 212 L925 365" class="arrow"/>
+  <path d="M745 475 L690 560" class="arrow"/>
+  <path d="M863 475 L925 560" class="arrow"/>
+  <path d="M990 171 L1045 171 L1045 445 L987 445" class="dash"/>
+</svg>
+

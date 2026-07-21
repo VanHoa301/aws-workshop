@@ -1,47 +1,91 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-07-13
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+## Overall evaluation
 
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
+Participating in the **First Cloud AI Journey Bootcamp** provided a practical and well-directed learning environment aligned with my goal of developing in Cloud Security. The program helped me learn AWS services while also improving research, project implementation, documentation, and presentation skills.
 
-### Overall Evaluation
+### 1. Learning and working environment
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+FCAJ provides a friendly and open environment that encourages learners to be proactive. When I encountered problems during labs or project work, I could discuss possible approaches and learn from mentors and other community members.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+I especially appreciated being encouraged to research independently before receiving guidance. This approach helped me develop the habit of reading documentation, analyzing errors, and taking responsibility for technical decisions.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+### 2. Mentor and admin support
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+The mentor provided clear direction, explained unfamiliar concepts, and encouraged questions. Rather than immediately providing an answer, the mentor often suggested an approach so that I could investigate and solve the problem myself.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+The admin team supported program information, learning material, and activities. Feedback throughout the program helped me adjust my learning process and improve the internship report.
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+### 3. Relevance to my specialization
 
----
+AWS, Cloud Security, IAM, log monitoring, and incident response were directly relevant to my **Cybersecurity** specialization.
 
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+The **CLOUD DOCUMENT MANAGEMENT SYSTEM** project allowed me to combine cloud document management with Amazon GuardDuty, AWS Security Hub, AWS CloudTrail, Amazon CloudWatch, and automated incident response. This helped connect university knowledge with a practical implementation problem.
 
----
+### 4. Learning and skill development
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+During the program, I improved my ability to:
+
+- Use and integrate AWS services.
+- Read and summarize technical documentation.
+- Analyze architecture and incident handling flows.
+- Write worklogs, a proposal, technical blogs, and event reports.
+- Manage progress over 12 weeks.
+- Prepare presentations and explain design decisions.
+- Receive feedback and improve deliverables.
+
+The two FCAJ Community Day events also expanded my understanding of AI Agents, Prompt Engineering, DevOps, Amazon CloudFront, observability, and enterprise security.
+
+### 5. Knowledge-sharing culture
+
+A key strength of FCAJ is its knowledge-sharing culture. The content connects theory with implementation experience, common problems, and practical problem-solving approaches.
+
+Learning from mentors, engineers, and speakers helped me understand that strong technical work must be combined with business-first thinking, communication, responsibility, and security awareness.
+
+## What I valued most
+
+The most satisfying outcome was completing a broad learning path from AWS fundamentals to designing and implementing a project with security monitoring and automated incident response.
+
+The results included:
+
+- A project with a clear architecture and objective.
+- A complete 12-week worklog.
+- Two technical blogs.
+- Two event reports.
+- Knowledge and experience that I can continue developing after the program.
+
+## Areas that could be improved
+
+The program could consider adding:
+
+- Regular reviews so learners can track progress and receive feedback earlier.
+- Incident simulations and small-group architecture reviews.
+- A centralized collection of guides, examples, and common issues.
+
+These additions would make learning more convenient and help learners complete projects more effectively.
+
+## Suggestions and expectations
+
+I hope the program continues offering in-depth sessions about Cloud Security, DevOps, Infrastructure as Code, and secure enterprise AI adoption.
+
+I would also welcome opportunities to:
+
+1. Review architecture with mentors.
+2. Practice incident response through simulations.
+3. Present projects and receive technical feedback.
+4. Continue developing the CLOUD DOCUMENT MANAGEMENT SYSTEM toward practical deployment.
+5. Stay connected with the community and learn from other projects.
+
+## Would I recommend the program?
+
+I would recommend First Cloud AI Journey to students and learners interested in AWS and Cloud Security. It is particularly suitable for people who are proactive, willing to practice, and ready to investigate problems independently.
+
+## Acknowledgement
+
+I sincerely thank the mentor, admin team, and FCAJ community for their support throughout the program. The knowledge, feedback, and experience provide an important foundation for my continued development in cloud computing and cybersecurity.

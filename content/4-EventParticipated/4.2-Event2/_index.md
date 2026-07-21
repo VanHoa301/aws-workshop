@@ -1,126 +1,128 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "FCAJ Community Day – Cloud and AI Agents"
+date: 2026-06-27
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+## FCAJ Community Day Report
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+**Date:** June 27, 2026  
+**Role:** Attendee
 
-### Event Objectives
+### Event objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share practical cloud computing experiences and perspectives from enterprise environments.
+- Introduce AI Agent solutions for Cloud Operations, Vietnamese voice processing, and human resources.
+- Present standard security architecture practices for integrating AI into internal enterprise systems.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Steve Trần** – Founder, Cloud Thinker.
+- **Hiếu Nghị** – Renova Cloud.
+- **Kiệt** – Student Builder Group.
+- **Trung** – CEO, Re AI.
+- **Bảo and Nguyên** – Cloud Engineers, Cloud Kinetics.
+- **Trường** – AI Solution, Noventiq.
+- **Minh Anh** – Solution Sales, Noventiq.
+- **Toàn Nguyễn** – AWS Security Builder.
 
-### Key Highlights
+## Key highlights
 
-#### Identifying the drawbacks of legacy application architecture
+### AI Agents in Cloud Operations
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+As microservice systems become more complex, manual operations require more time and cost and become difficult to scale.
 
-#### Transitioning to modern application architecture – Microservices
+AI Agents can assist DevOps engineers with incident investigation, code reviews, FinOps optimization, and automated security assessments or penetration testing. AI acts as an analytical assistant that proposes actions, helping technical teams work faster and more systematically.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+### Building Voice AI for Vietnamese
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+Traditional Speech-to-Speech models still face limitations with lower-resource languages such as Vietnamese.
 
-#### Domain-Driven Design (DDD)
+The architecture is separated into three stages:
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+1. **STT (Speech-to-Text):** Convert speech into text.
+2. **LLM (Large Language Model):** Analyze context and generate a response.
+3. **TTS (Text-to-Speech):** Convert the response back into speech.
 
-#### Event-Driven Architecture
+Separating the stages makes content easier to control and reduces hallucination. Tool Calling, context recognition, gender recognition, and interruption timing can make interactions more natural.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+### Incident response with AWS DevOps Agent
 
-#### Compute Evolution
+AWS DevOps Agent helps address Fragmented Telemetry, where logs and traces are distributed across multiple sources.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+The automated workflow includes:
 
-#### Amazon Q Developer
+1. Classify information.
+2. Investigate the root cause.
+3. Recommend remediation.
+4. Improve the system.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+A Human-in-the-loop model remains essential: AI proposes actions, while people review and decide whether to execute them.
 
-### Key Takeaways
+### Transforming HR workflows with Amazon Q
 
-#### Design Mindset
+Manual CV screening can be subjective and may overlook suitable candidates.
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+Amazon Q can understand job descriptions, extract information from CVs including PDFs and scanned images, compare candidates, and provide more objective scores. This reduces repetitive HR work and allows staff to focus on deeper evaluation.
 
-#### Technical Architecture
+### Security architecture for Amazon Q
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+Public endpoints can increase the risk of DDoS attacks, interception, or data leakage during transmission.
 
-#### Modernization Strategy
+A secure connection flow can use VPC connections, private subnets, and an Application Load Balancer to protect internal data. Private connectivity and access permissions should be designed from the beginning when integrating AI into production systems.
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+## What I learned
 
-### Applying to Work
+### Design mindset
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Human-in-the-loop:** AI supports and amplifies human capability rather than completely replacing specialists.
+- **Business-first approach:** AI tools and technology processes should begin with real business problems and needs.
+- AI adoption requires clear review mechanisms, permissions, and decision-making responsibilities.
 
-### Event Experience
+### Technical architecture
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+- How STT, LLM, and TTS modules can be separated for Vietnamese voice recognition and responses.
+- How VPCs, private subnets, and Application Load Balancers create closed network environments for AI systems and MCP servers.
+- The roles of logs, metrics, traces, and observability in AI-assisted incident investigation.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+### Modernization strategy
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- AI is suitable for repetitive tasks such as reading CVs, summarizing error logs, and assisting root-cause analysis.
+- Automation gives employees more time for strategic work and decision-making.
+- Effective AI adoption requires sufficiently mature infrastructure, particularly observability and clear operational data.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+## Applying the lessons to work
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- **AWS DevOps Agent:** Experiment with project integration to reduce MTTR when incidents occur.
+- **GenAI in business workflows:** Use Amazon Q Developer or AI Agents to help non-technical teams such as HR and Admin analyze data.
+- **Security improvements:** Review API connections to third-party AI services and prefer private connections.
+- **Human-in-the-loop:** Require human review before actions that affect production environments.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+## Event experience
 
-#### Some event photos
-*Add your event photos here*  
+Attending FCAJ Community Day was a practical and in-depth experience that helped me learn about current AI Agent trends on AWS.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+### Learning from experienced professionals
+
+The Founder, CEO, Cloud Engineer, and Security Builder speakers provided perspectives from startups through large enterprises. Their sessions covered technology as well as real operational, HR, and security challenges.
+
+### Visual technical demonstrations
+
+Live demonstrations such as a responsive Voice Bot, AI-assisted system troubleshooting, and AI CV analysis made the workflows easier to understand. The examples showed how AI Agents combine analysis with Tool Calling to support operational work.
+
+### Networking and discussion
+
+The event provided opportunities to ask speakers about regional Vietnamese accents, data transfer costs, and real deployment issues. The discussion helped clarify the gap between technical demonstrations and production systems.
+
+## Lessons learned
+
+- AI is evolving from simple chatbots into Agent ecosystems that can analyze information and invoke tools.
+- Data Security and Observability are essential foundations before integrating AI into enterprise operations.
+- New technology must include role-based access control, review mechanisms, and clearly limited actions.
+- AI is most effective when it helps people make faster, more accurate, data-informed decisions.
+
+## Conclusion
+
+FCAJ Community Day expanded my knowledge of cloud computing, AI Agents, Voice AI, DevOps automation, and AWS security architecture. It also provided clearer direction for applying these technologies to practical projects.
