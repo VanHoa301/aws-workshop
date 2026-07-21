@@ -14,7 +14,7 @@ pre: " <b> 1.4. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 11/05 – 17/05/2026 | - Worked at the office according to the Bootcamp schedule.<br>- Became familiar with the company workflow.<br>- Continued practicing basic AWS labs. |
+| 11/05 – 15/05/2026 | - Worked at the office according to the Bootcamp schedule.<br>- Became familiar with the company workflow.<br>- Continued practicing basic AWS labs. |
 
 ### Week 4 Achievements
 

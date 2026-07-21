@@ -14,7 +14,7 @@ pre: " <b> 1.5. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 18/05 – 24/05/2026 | - Researched the CLOUD DOCUMENT MANAGEMENT SYSTEM project.<br>- Studied Amazon GuardDuty, AWS Security Hub, AWS IAM, and VPC Flow Logs.<br>- Designed the system architecture and identified the required components. |
+| 18/05 – 22/05/2026 | - Researched the CLOUD DOCUMENT MANAGEMENT SYSTEM project.<br>- Studied Amazon GuardDuty, AWS Security Hub, AWS IAM, and VPC Flow Logs.<br>- Designed the system architecture and identified the required components. |
 
 ### Week 5 Achievements
 

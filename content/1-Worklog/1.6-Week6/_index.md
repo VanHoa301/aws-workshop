@@ -14,7 +14,7 @@ pre: " <b> 1.6. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 25/05 – 31/05/2026 | - Configured EC2, VPC, Security Groups, and IAM roles.<br>- Enabled VPC Flow Logs and Amazon GuardDuty.<br>- Studied AWS Systems Manager Session Manager for secure EC2 administration.<br>- Designed the security incident handling flow. |
+| 25/05 – 29/05/2026 | - Configured EC2, VPC, Security Groups, and IAM roles.<br>- Enabled VPC Flow Logs and Amazon GuardDuty.<br>- Studied AWS Systems Manager Session Manager for secure EC2 administration.<br>- Designed the security incident handling flow. |
 
 ### Week 6 Achievements
 

@@ -14,7 +14,7 @@ pre: " <b> 1.9. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 15/06 – 21/06/2026 | - Triển khai AWS Lambda xử lý sự kiện GuardDuty.<br>- Cấu hình Amazon SNS gửi email cảnh báo.<br>- Tạo bảng Amazon DynamoDB lưu trữ thông tin sự cố.<br>- Kiểm thử quy trình phản ứng sự cố tự động. |
+| 15/06 – 19/06/2026 | - Triển khai AWS Lambda xử lý sự kiện GuardDuty.<br>- Cấu hình Amazon SNS gửi email cảnh báo.<br>- Tạo bảng Amazon DynamoDB lưu trữ thông tin sự cố.<br>- Kiểm thử quy trình phản ứng sự cố tự động. |
 
 ### Kết quả đạt được tuần 9
 

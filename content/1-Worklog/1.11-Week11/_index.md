@@ -14,7 +14,7 @@ pre: " <b> 1.11. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 29/06 – 05/07/2026 | - Reviewed and optimized IAM roles, Security Groups, and security policies.<br>- Finalized the AWS deployment architecture diagram.<br>- Tested the complete system.<br>- Recorded results and proposed improvements. |
+| 29/06 – 03/07/2026 | - Reviewed and optimized IAM roles, Security Groups, and security policies.<br>- Finalized the AWS deployment architecture diagram.<br>- Tested the complete system.<br>- Recorded results and proposed improvements. |
 
 ### Week 11 Achievements
 

@@ -14,7 +14,7 @@ pre: " <b> 1.8. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 08/06 – 14/06/2026 | - Enabled and configured Amazon GuardDuty.<br>- Integrated AWS Security Hub with GuardDuty.<br>- Studied Amazon EventBridge.<br>- Built an automated security event handling flow. |
+| 08/06 – 12/06/2026 | - Enabled and configured Amazon GuardDuty.<br>- Integrated AWS Security Hub with GuardDuty.<br>- Studied Amazon EventBridge.<br>- Built an automated security event handling flow. |
 
 ### Week 8 Achievements
 

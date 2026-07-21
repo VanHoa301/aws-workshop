@@ -14,7 +14,7 @@ pre: " <b> 1.5. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 18/05 – 24/05/2026 | - Nghiên cứu dự án CLOUD DOCUMENT MANAGEMENT SYSTEM.<br>- Tìm hiểu Amazon GuardDuty, AWS Security Hub, AWS IAM và VPC Flow Logs.<br>- Thiết kế kiến trúc hệ thống và xác định các thành phần cần triển khai. |
+| 18/05 – 22/05/2026 | - Nghiên cứu dự án CLOUD DOCUMENT MANAGEMENT SYSTEM.<br>- Tìm hiểu Amazon GuardDuty, AWS Security Hub, AWS IAM và VPC Flow Logs.<br>- Thiết kế kiến trúc hệ thống và xác định các thành phần cần triển khai. |
 
 ### Kết quả đạt được tuần 5
 

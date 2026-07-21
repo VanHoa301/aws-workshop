@@ -14,7 +14,7 @@ pre: " <b> 1.3. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 03/05 – 10/05/2026 | - Studied Amazon EC2, Amazon S3, and AWS IAM.<br>- Practiced creating an EC2 instance and an S3 bucket.<br>- Built the initial environment for the Cloud/AI project. |
+| 04/05 – 08/05/2026 | - Studied Amazon EC2, Amazon S3, and AWS IAM.<br>- Practiced creating an EC2 instance and an S3 bucket.<br>- Built the initial environment for the Cloud/AI project. |
 
 ### Week 3 Achievements
 

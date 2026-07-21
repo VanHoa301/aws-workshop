@@ -14,7 +14,7 @@ pre: " <b> 1.11. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 29/06 – 05/07/2026 | - Kiểm tra và tối ưu IAM Role, Security Group và chính sách bảo mật.<br>- Hoàn thiện sơ đồ kiến trúc triển khai trên AWS.<br>- Kiểm thử toàn bộ hệ thống.<br>- Ghi nhận kết quả và đề xuất cải tiến. |
+| 29/06 – 03/07/2026 | - Kiểm tra và tối ưu IAM Role, Security Group và chính sách bảo mật.<br>- Hoàn thiện sơ đồ kiến trúc triển khai trên AWS.<br>- Kiểm thử toàn bộ hệ thống.<br>- Ghi nhận kết quả và đề xuất cải tiến. |
 
 ### Kết quả đạt được tuần 11
 

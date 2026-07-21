@@ -14,7 +14,7 @@ pre: " <b> 1.1. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 15/04 – 20/04/2026 | - Registered an AWS account.<br>- Joined the First Cloud AI Journey Bootcamp.<br>- Started foundational AWS Cloud courses. |
+| 20/04 – 24/04/2026 | - Registered an AWS account.<br>- Joined the First Cloud AI Journey Bootcamp.<br>- Started foundational AWS Cloud courses. |
 
 ### Week 1 Achievements
 

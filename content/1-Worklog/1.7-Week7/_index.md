@@ -14,7 +14,7 @@ pre: " <b> 1.7. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 01/06 – 07/06/2026 | - Practiced AWS Systems Manager Session Manager.<br>- Configured VPC endpoints for Systems Manager.<br>- Created an S3 bucket for session logs.<br>- Practiced port forwarding to connect to a private instance. |
+| 01/06 – 05/06/2026 | - Practiced AWS Systems Manager Session Manager.<br>- Configured VPC endpoints for Systems Manager.<br>- Created an S3 bucket for session logs.<br>- Practiced port forwarding to connect to a private instance. |
 
 ### Week 7 Achievements
 

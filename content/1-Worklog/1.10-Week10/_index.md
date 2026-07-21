@@ -14,7 +14,7 @@ pre: " <b> 1.10. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 22/06 – 28/06/2026 | - Configured AWS CloudTrail for system activity logging.<br>- Set up Amazon CloudWatch Logs for monitoring.<br>- Simulated security attack scenarios.<br>- Evaluated the system's detection and response capabilities. |
+| 22/06 – 26/06/2026 | - Configured AWS CloudTrail for system activity logging.<br>- Set up Amazon CloudWatch Logs for monitoring.<br>- Simulated security attack scenarios.<br>- Evaluated the system's detection and response capabilities. |
 
 ### Week 10 Achievements
 

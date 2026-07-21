@@ -14,7 +14,7 @@ pre: " <b> 1.6. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 25/05 – 31/05/2026 | - Cấu hình EC2, VPC, Security Group và IAM Role.<br>- Kích hoạt VPC Flow Logs và Amazon GuardDuty.<br>- Nghiên cứu AWS Systems Manager Session Manager để quản trị EC2 an toàn.<br>- Xây dựng luồng xử lý sự cố bảo mật. |
+| 25/05 – 29/05/2026 | - Cấu hình EC2, VPC, Security Group và IAM Role.<br>- Kích hoạt VPC Flow Logs và Amazon GuardDuty.<br>- Nghiên cứu AWS Systems Manager Session Manager để quản trị EC2 an toàn.<br>- Xây dựng luồng xử lý sự cố bảo mật. |
 
 ### Kết quả đạt được tuần 6
 

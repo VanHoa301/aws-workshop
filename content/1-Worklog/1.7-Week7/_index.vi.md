@@ -14,7 +14,7 @@ pre: " <b> 1.7. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 01/06 – 07/06/2026 | - Thực hành AWS Systems Manager Session Manager.<br>- Cấu hình VPC Endpoint cho Systems Manager.<br>- Tạo S3 Bucket lưu Session Logs.<br>- Thực hành Port Forwarding để kết nối đến Private Instance. |
+| 01/06 – 05/06/2026 | - Thực hành AWS Systems Manager Session Manager.<br>- Cấu hình VPC Endpoint cho Systems Manager.<br>- Tạo S3 Bucket lưu Session Logs.<br>- Thực hành Port Forwarding để kết nối đến Private Instance. |
 
 ### Kết quả đạt được tuần 7
 

@@ -14,7 +14,7 @@ pre: " <b> 1.8. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 08/06 – 14/06/2026 | - Kích hoạt và cấu hình Amazon GuardDuty.<br>- Tích hợp AWS Security Hub với GuardDuty.<br>- Nghiên cứu Amazon EventBridge.<br>- Xây dựng luồng tự động xử lý sự kiện bảo mật. |
+| 08/06 – 12/06/2026 | - Kích hoạt và cấu hình Amazon GuardDuty.<br>- Tích hợp AWS Security Hub với GuardDuty.<br>- Nghiên cứu Amazon EventBridge.<br>- Xây dựng luồng tự động xử lý sự kiện bảo mật. |
 
 ### Kết quả đạt được tuần 8
 

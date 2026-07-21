@@ -14,7 +14,7 @@ pre: " <b> 1.9. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 15/06 – 21/06/2026 | - Deployed AWS Lambda to process GuardDuty events.<br>- Configured Amazon SNS to send email alerts.<br>- Created an Amazon DynamoDB table to store incident information.<br>- Tested the automated incident response process. |
+| 15/06 – 19/06/2026 | - Deployed AWS Lambda to process GuardDuty events.<br>- Configured Amazon SNS to send email alerts.<br>- Created an Amazon DynamoDB table to store incident information.<br>- Tested the automated incident response process. |
 
 ### Week 9 Achievements
 

@@ -14,7 +14,7 @@ pre: " <b> 1.10. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 22/06 – 28/06/2026 | - Cấu hình AWS CloudTrail ghi nhận nhật ký hệ thống.<br>- Thiết lập Amazon CloudWatch Logs theo dõi hoạt động.<br>- Mô phỏng các tình huống tấn công bảo mật.<br>- Đánh giá khả năng phát hiện và phản ứng của hệ thống. |
+| 22/06 – 26/06/2026 | - Cấu hình AWS CloudTrail ghi nhận nhật ký hệ thống.<br>- Thiết lập Amazon CloudWatch Logs theo dõi hoạt động.<br>- Mô phỏng các tình huống tấn công bảo mật.<br>- Đánh giá khả năng phát hiện và phản ứng của hệ thống. |
 
 ### Kết quả đạt được tuần 10
 

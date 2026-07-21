@@ -14,7 +14,7 @@ pre: " <b> 1.12. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 06/07 – 12/07/2026 | - Hoàn thiện hệ thống và kiểm tra lần cuối.<br>- Tổng hợp kết quả triển khai dự án.<br>- Hoàn thiện báo cáo thực tập và tài liệu kỹ thuật.<br>- Chuẩn bị slide, hình ảnh và nội dung bảo vệ đồ án. |
+| 06/07 – 10/07/2026 | - Hoàn thiện hệ thống và kiểm tra lần cuối.<br>- Tổng hợp kết quả triển khai dự án.<br>- Hoàn thiện báo cáo thực tập và tài liệu kỹ thuật.<br>- Chuẩn bị slide, hình ảnh và nội dung bảo vệ đồ án. |
 
 ### Kết quả đạt được tuần 12
 

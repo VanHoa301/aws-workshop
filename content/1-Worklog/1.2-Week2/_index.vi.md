@@ -14,7 +14,7 @@ pre: " <b> 1.2. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 21/04 – 27/04/2026 | - Tiếp tục học các khóa học AWS Foundation.<br>- Đọc tài liệu về điện toán đám mây và kiến trúc AWS.<br>- Nghiên cứu và lựa chọn đề tài thực tập. |
+| 27/04 – 01/05/2026 | - Tiếp tục học các khóa học AWS Foundation.<br>- Đọc tài liệu về điện toán đám mây và kiến trúc AWS.<br>- Nghiên cứu và lựa chọn đề tài thực tập. |
 
 ### Kết quả đạt được tuần 2
 

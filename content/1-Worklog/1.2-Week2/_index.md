@@ -14,7 +14,7 @@ pre: " <b> 1.2. </b> "
 
 | Period | Work Description |
 | --- | --- |
-| 21/04 – 27/04/2026 | - Continued AWS Foundation courses.<br>- Studied cloud computing and AWS architecture documentation.<br>- Researched and selected an internship project topic. |
+| 27/04 – 01/05/2026 | - Continued AWS Foundation courses.<br>- Studied cloud computing and AWS architecture documentation.<br>- Researched and selected an internship project topic. |
 
 ### Week 2 Achievements
 

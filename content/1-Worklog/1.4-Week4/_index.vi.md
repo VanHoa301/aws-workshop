@@ -14,7 +14,7 @@ pre: " <b> 1.4. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 11/05 – 17/05/2026 | - Tham gia làm việc tại văn phòng theo lịch Bootcamp.<br>- Làm quen với quy trình làm việc của công ty.<br>- Tiếp tục thực hành các bài lab AWS cơ bản. |
+| 11/05 – 15/05/2026 | - Tham gia làm việc tại văn phòng theo lịch Bootcamp.<br>- Làm quen với quy trình làm việc của công ty.<br>- Tiếp tục thực hành các bài lab AWS cơ bản. |
 
 ### Kết quả đạt được tuần 4
 

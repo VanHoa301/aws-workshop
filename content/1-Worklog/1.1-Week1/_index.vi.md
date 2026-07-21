@@ -14,7 +14,7 @@ pre: " <b> 1.1. </b> "
 
 | Thời gian | Nội dung công việc |
 | --- | --- |
-| 15/04 – 20/04/2026 | - Đăng ký tài khoản AWS.<br>- Tham gia chương trình Bootcamp First Cloud AI Journey.<br>- Bắt đầu học các khóa học nền tảng về AWS Cloud. |
+| 20/04 – 24/04/2026 | - Đăng ký tài khoản AWS.<br>- Tham gia chương trình Bootcamp First Cloud AI Journey.<br>- Bắt đầu học các khóa học nền tảng về AWS Cloud. |
 
 ### Kết quả đạt được tuần 1
 
