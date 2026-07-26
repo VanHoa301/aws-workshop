@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">AWS file upload architecture using a Presigned URL</title>
+  <desc id="desc">Client requests an upload URL through API Gateway and Lambda, uploads directly to S3, and an S3 event triggers processing through EventBridge and Lambda.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#334155"/></marker>
+    <style>
+      .title{font:700 28px Arial,sans-serif;fill:#172033}.label{font:700 17px Arial,sans-serif;fill:#172033}.small{font:15px Arial,sans-serif;fill:#334155}.step{font:600 14px Arial,sans-serif;fill:#334155}.line{fill:none;stroke:#334155;stroke-width:3;marker-end:url(#arrow)}.box{stroke:#fff;stroke-width:2;rx:12}.cloud{fill:#f8fafc;stroke:#94a3b8;stroke-width:2;stroke-dasharray:8 7;rx:18}
+    </style>
+  </defs>
+  <rect width="1200" height="680" fill="#fff"/>
+  <text x="600" y="45" text-anchor="middle" class="title">Serverless File Upload with Amazon S3 Presigned URL</text>
+  <rect x="235" y="75" width="925" height="555" class="cloud"/>
+  <text x="265" y="108" class="small">AWS Cloud</text>
+
+  <rect x="35" y="245" width="150" height="105" fill="#e2e8f0" stroke="#64748b" stroke-width="2" rx="12"/>
+  <text x="110" y="290" text-anchor="middle" class="label">Client</text><text x="110" y="318" text-anchor="middle" class="small">Web / Mobile</text>
+
+  <rect x="290" y="235" width="155" height="125" fill="#8b5cf6" class="box"/>
+  <text x="367" y="290" text-anchor="middle" fill="#fff" class="label">API Gateway</text><text x="367" y="318" text-anchor="middle" fill="#fff" class="small">Upload API</text>
+
+  <rect x="535" y="235" width="155" height="125" fill="#f59e0b" class="box"/>
+  <text x="612" y="285" text-anchor="middle" fill="#fff" class="label">AWS Lambda</text><text x="612" y="313" text-anchor="middle" fill="#fff" class="small">Generate URL</text>
+
+  <rect x="805" y="135" width="160" height="125" fill="#5b9b28" class="box"/>
+  <text x="885" y="185" text-anchor="middle" fill="#fff" class="label">Amazon S3</text><text x="885" y="213" text-anchor="middle" fill="#fff" class="small">Upload files</text>
+
+  <rect x="805" y="360" width="160" height="115" fill="#d91e63" class="box"/>
+  <text x="885" y="410" text-anchor="middle" fill="#fff" class="label">EventBridge</text><text x="885" y="438" text-anchor="middle" fill="#fff" class="small">Object event</text>
+
+  <rect x="1000" y="360" width="130" height="115" fill="#f59e0b" class="box"/>
+  <text x="1065" y="410" text-anchor="middle" fill="#fff" class="label">Lambda</text><text x="1065" y="438" text-anchor="middle" fill="#fff" class="small">Processor</text>
+
+  <rect x="535" y="490" width="155" height="95" fill="#dc2626" class="box"/>
+  <text x="612" y="535" text-anchor="middle" fill="#fff" class="label">AWS IAM</text><text x="612" y="560" text-anchor="middle" fill="#fff" class="small">Access control</text>
+
+  <rect x="795" y="525" width="345" height="70" fill="#eef2ff" stroke="#818cf8" stroke-width="2" rx="12"/>
+  <text x="967" y="555" text-anchor="middle" class="label">Post-upload processing</text><text x="967" y="580" text-anchor="middle" class="small">Metadata • Notifications • Logs • Scanning</text>
+
+  <path d="M185 280H290" class="line"/><text x="237" y="265" text-anchor="middle" class="step">1. Request URL</text>
+  <path d="M445 297H535" class="line"/><text x="490" y="282" text-anchor="middle" class="step">2. Invoke</text>
+  <path d="M690 260C745 260 745 198 805 198" class="line"/><text x="743" y="225" text-anchor="middle" class="step">3. Sign PUT</text>
+  <path d="M535 340C460 405 215 420 150 350" class="line"/><text x="345" y="407" text-anchor="middle" class="step">4. Return Presigned URL</text>
+  <path d="M150 245C250 130 675 115 805 170" class="line"/><text x="500" y="125" text-anchor="middle" class="step">5. Upload directly to S3</text>
+  <path d="M885 260V360" class="line"/><text x="900" y="315" class="step">6. Object created</text>
+  <path d="M965 417H1000" class="line"/>
+  <path d="M1065 475V525" class="line"/><text x="1080" y="505" class="step">7. Process</text>
+  <path d="M612 490V360" class="line"/><text x="628" y="445" class="step">Least privilege</text>
+</svg>
