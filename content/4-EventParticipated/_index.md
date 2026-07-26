@@ -20,3 +20,9 @@ The event focused on career development in the AI era, Prompt Engineering, enter
 &emsp; **Role:** Attendee
 
 The event shared practical experience with cloud computing, AI Agents, Vietnamese Voice AI, AWS DevOps Agent, Amazon Q, and security architecture for internal AI systems.
+
+### [Event 3 – Agentic AI Buildweek 2026, July 25, 2026](4.3-Event3/)
+
+&emsp; **Role:** Attendee / Hackathon participant
+
+The 24-hour hackathon focused on building and presenting Agentic AI products on AWS, with practical lessons in Multi-Agent architecture, MVP delivery, AI reliability, and product pitching.

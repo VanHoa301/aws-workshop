@@ -20,3 +20,9 @@ Sự kiện tập trung vào định hướng nghề nghiệp trong kỷ nguyên
 &emsp; **Vai trò:** Người tham dự
 
 Sự kiện chia sẻ kinh nghiệm về Cloud, AI Agent, Voice AI tiếng Việt, AWS DevOps Agent, Amazon Q và kiến trúc bảo mật cho hệ thống AI nội bộ.
+
+### [Event 3 – Agentic AI Buildweek 2026 ngày 25/07/2026](4.3-Event3/)
+
+&emsp; **Vai trò:** Người tham dự / Thành viên tham gia Hackathon
+
+Hackathon 24 giờ tập trung vào việc xây dựng và trình bày sản phẩm Agentic AI trên AWS, mang lại bài học thực tế về kiến trúc Multi-Agent, triển khai MVP, độ tin cậy của AI và pitching sản phẩm.
